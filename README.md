@@ -10,7 +10,7 @@ Syncs [Agent Skills](https://agentskills.io/specification) from the repository t
 their directories into a ZIP, and uploads it.
 
 ```yaml
-- uses: dust-tt/dust-github-action@v1
+- uses: dust-tt/dust-github-action@v0.4.0
   with:
     method: upsert-skills
     workspace-id: ${{ vars.DUST_WORKSPACE_ID }}
@@ -60,7 +60,7 @@ Upserts agent configurations from YAML files in the repository to Dust. Searches
 them if found, creates new ones otherwise.
 
 ```yaml
-- uses: dust-tt/dust-github-action@v1
+- uses: dust-tt/dust-github-action@v0.4.0
   with:
     method: upsert-agent-configs
     workspace-id: ${{ vars.DUST_WORKSPACE_ID }}
@@ -118,7 +118,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Sync skills
-        uses: dust-tt/dust-github-action@v1
+        uses: dust-tt/dust-github-action@v0.4.0
         with:
           method: upsert-skills
           workspace-id: ${{ vars.DUST_WORKSPACE_ID }}
@@ -145,7 +145,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Sync agent configs
-        uses: dust-tt/dust-github-action@v1
+        uses: dust-tt/dust-github-action@v0.4.0
         with:
           method: upsert-agent-configs
           workspace-id: ${{ vars.DUST_WORKSPACE_ID }}
